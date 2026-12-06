@@ -1,0 +1,6 @@
+{
+  "name": "SHERU SHERU GAMING",
+  "description": "Premium 3D open-world simulator featuring a royal white lion hero, luxury supercars, superbikes, dynamic day/night city, countryside, and mobile-friendly controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
